@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic page information -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Tracker</title>
+
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main container for the entire page -->
+    <div class="container">
+
+        <!-- Header Section -->
+        <header>
+            <h1>📚 Student Task Tracker</h1>
+            <p>Manage your assignments and deadlines efficiently</p>
+        </header>
+
+        <!-- Form Section - Add New Task -->
+        <div class="form-section">
+            <h2>Add New Task</h2>
+
+            <!-- Form to input task details -->
+            <form id="taskForm">
+
+                <!-- Input for task title -->
+                <div class="form-group">
+                    <label for="title">Task Title:</label>
+                    <input
+                        type="text"
+                        id="title"
+                        name="title"
+                        placeholder="e.g., Complete Math Assignment"
+                        required>
+                </div>
+
+                <!-- Textarea for task description -->
+                <div class="form-group">
+                    <label for="description">Description:</label>
+                    <textarea
+                        id="description"
+                        name="description"
+                        rows="3"
+                        placeholder="e.g., Solve problems from Chapter 5"></textarea>
+                </div>
+
+                <!-- Input for due date -->
+                <div class="form-group">
+                    <label for="dueDate">Due Date:</label>
+                    <input
+                        type="date"
+                        id="dueDate"
+                        name="dueDate"
+                        required>
+                </div>
+
+                <!-- Submit button -->
+                <button type="submit" class="btn btn-primary">Add Task</button>
+            </form>
+        </div>
+
+        <!-- Tasks Display Section -->
+        <div class="tasks-section">
+            <h2>Your Tasks</h2>
+
+            <!-- Filter buttons -->
+            <div class="filter-buttons">
+                <button class="btn btn-filter active" onclick="filterTasks('all')">All Tasks</button>
+                <button class="btn btn-filter" onclick="filterTasks('Pending')">Pending</button>
+                <button class="btn btn-filter" onclick="filterTasks('Completed')">Completed</button>
+            </div>
+
+            <!-- Container where all tasks will be displayed -->
+            <div id="tasksList">
+                <!-- Tasks will be loaded here by JavaScript -->
+                <p class="loading">Loading tasks...</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,293 @@
+/* =====================================================
+   Student Task Tracker - CSS Styling
+   ===================================================== */
+
+/* Reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Basic styling for the entire page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Main container - centers content on page */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* =====================================================
+   Header Section
+   ===================================================== */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+header h1 {
+    color: #2c3e50;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #7f8c8d;
+    font-size: 16px;
+}
+
+/* =====================================================
+   Form Section - Add New Task
+   ===================================================== */
+.form-section {
+    background-color: #f8f9fa;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.form-section h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+/* Individual form fields */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #34495e;
+    font-weight: bold;
+}
+
+/* Styling for text inputs and date inputs */
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+/* =====================================================
+   Buttons
+   ===================================================== */
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Primary button - for adding tasks */
+.btn-primary {
+    background-color: #3498db;
+    color: white;
+    width: 100%;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+}
+
+/* Filter buttons */
+.btn-filter {
+    background-color: #ecf0f1;
+    color: #2c3e50;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+.btn-filter:hover {
+    background-color: #bdc3c7;
+}
+
+.btn-filter.active {
+    background-color: #3498db;
+    color: white;
+}
+
+/* Status buttons */
+.btn-status {
+    background-color: #f39c12;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.btn-status:hover {
+    background-color: #e67e22;
+}
+
+/* Delete button */
+.btn-delete {
+    background-color: #e74c3c;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.btn-delete:hover {
+    background-color: #c0392b;
+}
+
+/* =====================================================
+   Tasks Section - Display All Tasks
+   ===================================================== */
+.tasks-section {
+    margin-top: 30px;
+}
+
+.tasks-section h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+/* Filter buttons container */
+.filter-buttons {
+    margin-bottom: 20px;
+}
+
+/* Task list container */
+#tasksList {
+    min-height: 200px;
+}
+
+/* Individual task card */
+.task-card {
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+/* Task card header - contains title and status badge */
+.task-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.task-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+/* Status badge */
+.status-badge {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status-pending {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.status-completed {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+/* Task description */
+.task-description {
+    color: #7f8c8d;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+/* Task due date */
+.task-date {
+    color: #95a5a6;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+/* Task actions - buttons container */
+.task-actions {
+    display: flex;
+    gap: 10px;
+}
+
+/* Loading and empty state messages */
+.loading,
+.empty-message {
+    text-align: center;
+    color: #95a5a6;
+    padding: 40px;
+    font-size: 16px;
+}
+
+/* =====================================================
+   Completed task styling
+   ===================================================== */
+.task-card.completed {
+    background-color: #f8f9fa;
+    border-left: 4px solid #27ae60;
+}
+
+.task-card.completed .task-title {
+    text-decoration: line-through;
+    color: #7f8c8d;
+}
+
+/* =====================================================
+   Pending task styling
+   ===================================================== */
+.task-card.pending {
+    border-left: 4px solid #f39c12;
+}
+
+/* =====================================================
+   Responsive Design - for smaller screens
+   ===================================================== */
+@media (max-width: 600px) {
+    .container {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    .task-actions {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
